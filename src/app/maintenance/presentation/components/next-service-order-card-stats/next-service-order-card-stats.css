@@ -1,0 +1,16 @@
+.next-service-order {
+  margin-top: 32px;
+}
+
+.next-service-order h2 {
+  margin-bottom: 16px;
+  font-size: 26px;
+}
+
+.service-order-card {
+  border-radius: 16px;
+}
+
+.service-order-card p {
+  margin: 8px 0;
+}

@@ -1,0 +1,31 @@
+.stats-card {
+  height: 100%;
+  border-radius: 16px;
+}
+
+.stats-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.metric-row span {
+  color: #555;
+}
+
+.metric-row strong {
+  font-size: 18px;
+}
+
+.stats-footer {
+  padding: 16px;
+  font-weight: 600;
+  border-top: 1px solid #eeeeee;
+}

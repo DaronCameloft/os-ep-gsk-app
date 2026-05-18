@@ -1,0 +1,29 @@
+{
+  "option": {
+    "home": "Home",
+    "new-issue": "New issue"
+  },
+  "issues": {
+    "reload": "Reload"
+  },
+  "home": {
+    "title": "Home",
+    "subtitle": "Innovation to prevent and treat disease is at the heart of everything we do."
+  },
+  "footer": {
+    "text": "GSK (https://www.gsk.com/) is a global bio pharmaceutical company whose purpose is to join science, technology and talent to anticipate diseases. "
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The requested route was not found:",
+    "button": "Return to Home"
+  },
+  "newIssue": {
+    "form": {
+      "title": "New Issue",
+      "description": "Add an Issue Record",
+      "create": "Create",
+      "cancel": "Cancel"
+    }
+  }
+}

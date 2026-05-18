@@ -1,0 +1,189 @@
+{
+  "equipments": [
+    {
+      "id": 1,
+      "name": "Tablet Press Machine",
+      "costPerHour": 120.5,
+      "impactInProductionLine": "Total",
+      "defaultAction": "Repair"
+    },
+    {
+      "id": 2,
+      "name": "Capsule Filling Machine",
+      "costPerHour": 95.75,
+      "impactInProductionLine": "Partial",
+      "defaultAction": "Replace"
+    },
+    {
+      "id": 3,
+      "name": "Sterile Mixer",
+      "costPerHour": 140,
+      "impactInProductionLine": "Total",
+      "defaultAction": "Repair"
+    },
+    {
+      "id": 4,
+      "name": "Labeling Unit",
+      "costPerHour": 60.25,
+      "impactInProductionLine": "None",
+      "defaultAction": "Replace"
+    },
+    {
+      "id": 5,
+      "name": "Packaging Conveyor",
+      "costPerHour": 80,
+      "impactInProductionLine": "Partial",
+      "defaultAction": "Repair"
+    }
+  ],
+  "issues": [
+    {
+      "id": 1,
+      "equipmentId": 1,
+      "issueType": "NoOperation",
+      "registeredAt": "2026-05-10T08:30:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 2,
+      "equipmentId": 2,
+      "issueType": "SlowOperation",
+      "registeredAt": "2026-05-11T10:15:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 3,
+      "equipmentId": 3,
+      "issueType": "WrongOperation",
+      "registeredAt": "2026-05-12T14:00:00.000Z",
+      "status": "Closed"
+    },
+    {
+      "id": 4,
+      "equipmentId": 4,
+      "issueType": "SlowOperation",
+      "registeredAt": "2026-05-13T09:45:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 5,
+      "equipmentId": 5,
+      "issueType": "NoOperation",
+      "registeredAt": "2026-05-14T11:20:00.000Z",
+      "status": "Closed"
+    },
+    {
+      "id": 6,
+      "equipmentId": 3,
+      "issueType": "NoOperation",
+      "registeredAt": "2026-05-15T07:10:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 7,
+      "equipmentId": 2,
+      "issueType": "WrongOperation",
+      "registeredAt": "2026-05-16T16:40:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 8,
+      "equipmentId": 5,
+      "issueType": "SlowOperation",
+      "registeredAt": "2026-05-17T13:25:00.000Z",
+      "status": "Open"
+    },
+    {
+      "id": 9,
+      "equipmentId": 2,
+      "issueType": "SlowOperation",
+      "registeredAt": "2026-05-18T19:11:25.601Z",
+      "status": "Open",
+      "apiId": "v1"
+    },
+    {
+      "id": 10,
+      "equipmentId": 3,
+      "issueType": "SlowOperation",
+      "registeredAt": "2026-05-18T19:46:41.437Z",
+      "status": "Open",
+      "apiId": "v1"
+    }
+  ],
+  "service-orders": [
+    {
+      "id": 1,
+      "equipmentId": 1,
+      "issueId": 1,
+      "neededAction": "Repair",
+      "priority": "High",
+      "registeredAt": "2026-05-10T08:35:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "equipmentId": 2,
+      "issueId": 2,
+      "neededAction": "Replace",
+      "priority": "Normal",
+      "registeredAt": "2026-05-11T10:20:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 3,
+      "equipmentId": 3,
+      "issueId": 3,
+      "neededAction": "Repair",
+      "priority": "High",
+      "registeredAt": "2026-05-12T14:10:00.000Z",
+      "completedAt": "2026-05-12T18:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "equipmentId": 4,
+      "issueId": 4,
+      "neededAction": "Replace",
+      "priority": "Normal",
+      "registeredAt": "2026-05-13T09:50:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 5,
+      "equipmentId": 3,
+      "issueId": 6,
+      "neededAction": "Repair",
+      "priority": "High",
+      "registeredAt": "2026-05-15T07:20:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 6,
+      "equipmentId": 2,
+      "issueId": 7,
+      "neededAction": "Replace",
+      "priority": "Normal",
+      "registeredAt": "2026-05-16T16:50:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 7,
+      "equipmentId": 2,
+      "issueId": 9,
+      "neededAction": "Replace",
+      "priority": "Normal",
+      "registeredAt": "2026-05-18T19:11:25.601Z",
+      "completedAt": null,
+      "apiId": "v1"
+    },
+    {
+      "id": 8,
+      "equipmentId": 3,
+      "issueId": 10,
+      "neededAction": "Repair",
+      "priority": "High",
+      "registeredAt": "2026-05-18T19:46:41.437Z",
+      "completedAt": null,
+      "apiId": "v1"
+    }
+  ]
+}

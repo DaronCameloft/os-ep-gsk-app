@@ -1,0 +1,15 @@
+.page-not-found-view {
+  max-width: 720px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.page-not-found-view h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.page-not-found-view p {
+  margin-bottom: 24px;
+  font-size: 18px;
+}

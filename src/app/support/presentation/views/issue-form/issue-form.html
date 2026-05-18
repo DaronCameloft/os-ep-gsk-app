@@ -1,0 +1,67 @@
+<section class="issue-form-view" aria-labelledby="new-issue-title">
+  <mat-card class="form-card">
+    <mat-card-header>
+      <mat-card-title id="new-issue-title">{{ 'newIssue.form.title' | translate }}</mat-card-title>
+      <mat-card-subtitle>{{ 'newIssue.form.description' | translate }}</mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+      @if (store.error()) {
+        <p class="error-message" role="alert">
+          {{ store.error() }}
+        </p>
+      }
+
+      <form [formGroup]="form" (ngSubmit)="submit()" aria-label="New issue form">
+        <mat-form-field appearance="outline">
+          <mat-label>Equipment</mat-label>
+
+          <mat-select formControlName="equipmentId" required>
+            @for (equipment of store.equipments(); track equipment.id) {
+              <mat-option [value]="equipment.id">
+                {{ equipment.name }}
+              </mat-option>
+            }
+          </mat-select>
+
+          @if (isInvalid('equipmentId')) {
+            <mat-error>{{ errorMessages('equipmentId') }}</mat-error>
+          }
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Issue Type</mat-label>
+
+          <mat-select formControlName="issueType" required>
+            @for (issueType of issueTypeOptions; track issueType) {
+              <mat-option [value]="issueType">
+                {{ issueType }}
+              </mat-option>
+            }
+          </mat-select>
+
+          @if (isInvalid('issueType')) {
+            <mat-error>{{ errorMessages('issueType') }}</mat-error>
+          }
+        </mat-form-field>
+
+        <div class="form-actions">
+          <button
+            mat-raised-button
+            color="primary"
+            type="submit"
+            [disabled]="form.invalid">
+            {{ 'newIssue.form.create' | translate }}
+          </button>
+
+          <button
+            mat-button
+            type="button"
+            (click)="cancel()">
+            {{ 'newIssue.form.cancel' | translate }}
+          </button>
+        </div>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</section>

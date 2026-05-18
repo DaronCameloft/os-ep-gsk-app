@@ -1,0 +1,41 @@
+<section class="next-service-order" aria-labelledby="next-service-order-title">
+  <h2 id="next-service-order-title">Next Service Order</h2>
+
+  <mat-card class="service-order-card" appearance="outlined">
+    <mat-card-content>
+      @if (store.nextHighPriorityServiceOrder(); as serviceOrder) {
+        <p>
+          <strong>Equipment:</strong>
+          {{ store.equipmentNameById(serviceOrder.equipmentId) }}
+        </p>
+
+        <p>
+          <strong>Issue ID:</strong>
+          {{ serviceOrder.issueId }}
+        </p>
+
+        <p>
+          <strong>Needed Action:</strong>
+          {{ serviceOrder.neededAction }}
+        </p>
+
+        <p>
+          <strong>Priority:</strong>
+          {{ serviceOrder.priority }}
+        </p>
+
+        <p>
+          <strong>Registered At:</strong>
+          {{ serviceOrder.registeredAt | date: 'medium' }}
+        </p>
+
+        <p>
+          <strong>Completed At:</strong>
+          {{ serviceOrder.completedAt ? (serviceOrder.completedAt | date: 'medium') : 'Pending' }}
+        </p>
+      } @else {
+        <p>No high priority service orders found.</p>
+      }
+    </mat-card-content>
+  </mat-card>
+</section>

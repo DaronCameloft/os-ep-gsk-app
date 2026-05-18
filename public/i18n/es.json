@@ -1,0 +1,29 @@
+{
+  "option": {
+    "home": "Inicio",
+    "new-issue": "Nueva cuestión"
+  },
+  "issues": {
+    "reload": "Recargar"
+  },
+  "home": {
+    "title": "Inicio",
+    "subtitle": "La innovación para prevenir y tratar enfermedades está en el corazón de todo lo que hacemos."
+  },
+  "footer": {
+    "text": "GSK (https://www.gsk.com/) es una compañía biofarmacéutica global cuyo propósito es unir ciencia, tecnología y talento para anticiparnos a las enfermedades. "
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "message": "La ruta solicitada no fue encontrada:",
+    "button": "Volver a Inicio"
+  },
+  "newIssue": {
+    "form": {
+      "title": "Nueva cuestión",
+      "description": "Agregar un registro de problema",
+      "create": "Crear",
+      "cancel": "Cancelar"
+    }
+  }
+}

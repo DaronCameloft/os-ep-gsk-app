@@ -1,0 +1,32 @@
+<section class="issue-analytics" aria-labelledby="issue-analytics-title">
+  <h2 id="issue-analytics-title">Issue Analytics</h2>
+
+  @if (store.loading()) {
+    <mat-card class="state-card">
+      <mat-card-content>
+        Loading analytics...
+      </mat-card-content>
+    </mat-card>
+  }
+
+  @if (store.error()) {
+    <mat-card class="error-card" role="alert">
+      <mat-card-content>
+        {{ store.error() }}
+      </mat-card-content>
+    </mat-card>
+  }
+
+  <div class="analytics-grid">
+    @for (stat of store.issueTypeStats(); track stat.issueType) {
+      <app-issue-type-stats
+        [title]="stat.issueType"
+        firstMetricLabel="Cost Per Hour"
+        [firstMetricValue]="stat.costPerHour"
+        secondMetricLabel="Accumulated Cost"
+        [secondMetricValue]="stat.accumulatedCost"
+        footerLabel="Reported Issues"
+        [footerValue]="stat.reportedIssues" />
+    }
+  </div>
+</section>

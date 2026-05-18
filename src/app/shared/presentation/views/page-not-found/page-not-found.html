@@ -1,0 +1,14 @@
+<section class="page-not-found-view" aria-labelledby="page-not-found-title">
+  <h1 id="page-not-found-title">
+    {{ 'notFound.title' | translate }}
+  </h1>
+
+  <p>
+    {{ 'notFound.message' | translate }}
+    <strong>{{ currentRoute }}</strong>
+  </p>
+
+  <a mat-raised-button color="primary" routerLink="/home">
+    {{ 'notFound.button' | translate }}
+  </a>
+</section>

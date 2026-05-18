@@ -1,0 +1,32 @@
+<mat-toolbar class="toolbar" role="navigation" aria-label="Main navigation">
+  <a routerLink="/home" class="brand" aria-label="Go to Home">
+    <img
+      src="https://i.imgur.com/cqjMc5C.png"
+      alt="GSK logo"
+      class="brand-logo"
+    />
+  </a>
+
+  <div class="text-brand">
+    <p>GSK Rapid Support Platform</p>
+  </div>
+
+  <nav class="navigation" aria-label="Application navigation">
+    @for (option of options(); track option.link) {
+      <a
+        mat-button
+        [routerLink]="option.link"
+        routerLinkActive="active-link">
+        {{ option.label | translate }}
+      </a>
+    }
+  </nav>
+
+  <app-language-switcher />
+</mat-toolbar>
+
+<main class="main-content">
+  <router-outlet />
+</main>
+
+<app-footer-content />

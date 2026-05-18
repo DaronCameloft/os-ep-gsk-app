@@ -1,0 +1,19 @@
+<div class="language-switcher" aria-label="Language switcher">
+  <button
+    mat-button
+    type="button"
+    [class.active]="currentLanguage === 'en'"
+    aria-label="Switch language to English"
+    (click)="useLanguage('en')">
+    EN
+  </button>
+
+  <button
+    mat-button
+    type="button"
+    [class.active]="currentLanguage === 'es'"
+    aria-label="Cambiar idioma a español"
+    (click)="useLanguage('es')">
+    ES
+  </button>
+</div>

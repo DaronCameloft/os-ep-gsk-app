@@ -1,0 +1,19 @@
+.home-view {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-card {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
